@@ -1,0 +1,6 @@
+*.o
+*.elf
+*.ppm
+*.bin
+*.iso
+*.ali
