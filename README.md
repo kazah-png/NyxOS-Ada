@@ -11,14 +11,14 @@
   &nbsp;
   <img src="https://img.shields.io/badge/boots-yes-2ea44f?style=flat" />
   &nbsp;
-  <a href="https://github.com/kazah-png/nyx-os"><img src="https://img.shields.io/badge/family-NyxOS-800080?style=flat" /></a>
+  <a href="https://github.com/nyxos-dev/nyx-os"><img src="https://img.shields.io/badge/family-NyxOS-800080?style=flat" /></a>
 </p>
 
 ---
 
 ## About
 
-Part of the **[NyxOS](https://github.com/kazah-png/nyx-os) family** — the same OS, rebuilt from zero in a different language each time. This is the **Ada** cut, compiled with every check suppressed (`-gnatp`) and **no GNAT runtime** — the object has zero runtime dependencies. A Multiboot assembly stub calls `Kmain`, which overlays the VGA text buffer as an imported array at `0xB8000` and paints the banner.
+Part of the **[NyxOS](https://github.com/nyxos-dev/nyx-os) family** — the same OS, rebuilt from zero in a different language each time. This is the **Ada** cut, compiled with every check suppressed (`-gnatp`) and **no GNAT runtime** — the object has zero runtime dependencies. A Multiboot assembly stub calls `Kmain`, which overlays the VGA text buffer as an imported array at `0xB8000` and paints the banner.
 
 <div align="center">
   <img src="screenshot.png" alt="NyxOS-Ada booting in QEMU" width="640" />
